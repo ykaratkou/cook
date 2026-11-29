@@ -24,10 +24,10 @@ here assumes a human is the one doing step 2.
 
 ## Watermark
 
-**Ported up to pop commit `af9826ef` (2026-10-21)**, except the features listed
+**Ported up to pop commit `9e992d02` (2026-11-05)**, except the features listed
 under *Deferred* below, which were left at their pop state on purpose.
 
-Previous watermarks: `17648e6` (2026-09-27), `ee676f0` (2026-08-20).
+Previous watermarks: `af9826ef` (2026-10-21), `17648e6` (2026-09-27), `ee676f0` (2026-08-20).
 
 ## Scope: IN
 
@@ -195,7 +195,7 @@ Run at the end of every porting session:
 
 ## Sources in pop
 
-- The repository at `../pop`, watermark `af9826ef`. Pop's glossary is
+- The repository at `../pop`, watermark `9e992d02`. Pop's glossary is
   `GLOSSARY.md` since pop ADR-0285 (it was `CONTEXT.md`). Cook's glossary
   follows upstream and pop to `GLOSSARY.md` (2026-11-06), the name its
   vendored companion skills read. ADRs written before then still say

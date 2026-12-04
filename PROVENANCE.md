@@ -29,8 +29,8 @@ does not apply to it.
   beside this file is the upstream license file, copied verbatim
   (Copyright (c) 2026 Matt Pocock).
 - **Copied from**: tag/version `1.3.2`, commit
-  `a496f5513d4a4cf889bc48e189e579f4b0bdf6aa`
-- **Copy date**: 2026-10-30
+  `58af1d77d729302e277e034758973e42561a63f8`
+- **Copy date**: 2026-12-04
 - **Upstream paths**: `skills/engineering/{grill-with-docs,domain-modeling,to-spec,to-tickets,wayfinder,research,prototype}`,
   `skills/productivity/grilling` — flattened to one directory per skill here,
   because Claude Code discovers skills as `skills/<name>/SKILL.md` and cook's
